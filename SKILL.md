@@ -219,7 +219,7 @@ Use hooks when a rule must fire automatically:
 
 Current official mechanics to preserve:
 
-- Dynamic Workflows require Claude Code v2.1.154 or later.
+- Dynamic Workflows require a recent version of Claude Code; confirm the minimum version in `/config` or the current release notes.
 - They are available on paid plans and supported API provider setups.
 - Some users may need to enable Dynamic Workflows in `/config`.
 - A workflow is a script Claude writes for the task and runs across subagents.
