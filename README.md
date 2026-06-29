@@ -23,8 +23,8 @@ Use it when you need to turn repeatable agent work into an auditable, observable
 Copy this directory into your skills folder:
 
 ```bash
-mkdir -p ~/.codex/skills/workflows-engineering
-cp -R SKILL.md references metadata.json ~/.codex/skills/workflows-engineering/
+mkdir -p ~/.claude/skills/workflows-engineering
+cp -R SKILL.md references metadata.json ~/.claude/skills/workflows-engineering/
 ```
 
 Then ask your agent about Claude Code Dynamic Workflows, workflow design, agentic loops, or when to use workflows versus neighboring primitives.
